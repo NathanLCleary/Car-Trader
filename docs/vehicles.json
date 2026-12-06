@@ -1,0 +1,8 @@
+[
+  {"id":1,"make":"Ford","model":"Fiesta","year":2018,"color":"Blue","mileage":84200,"litre":1.0,"cond":"Good","seller":"Dealer","price":10800},
+  {"id":2,"make":"Toyota","model":"Yaris","year":2020,"color":"Silver","mileage":45100,"litre":1.5,"cond":"Excellent","seller":"Private","price":15100},
+  {"id":3,"make":"Volkswagen","model":"Golf","year":2019,"color":"White","mileage":69500,"litre":1.4,"cond":"Good","seller":"Dealer","price":16450},
+  {"id":4,"make":"Hyundai","model":"i30","year":2017,"color":"Red","mileage":96300,"litre":1.6,"cond":"Fair","seller":"Private","price":9250},
+  {"id":5,"make":"Mazda","model":"3","year":2021,"color":"Grey","mileage":38400,"litre":2.0,"cond":"Excellent","seller":"Dealer","price":20400},
+  {"id":6,"make":"Škoda","model":"Octavia","year":2020,"color":"Black","mileage":61100,"litre":1.5,"cond":"Good","seller":"Dealer","price":17800}
+]

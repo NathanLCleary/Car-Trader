@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Search and manage a sample used-car inventory.">
+    <title>Car Trader</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="app.js"></script>
+</head>
+<body>
+    <header>
+        <div class="wrap masthead">
+            <div>
+                <h1>Car Trader</h1>
+                <p id="mode-label">Sample inventory · Edits are saved in this browser</p>
+            </div>
+            <button type="button" class="primary" id="add" disabled>Add vehicle</button>
+        </div>
+    </header>
+    <main class="wrap">
+        <form class="filters" id="filters" role="search">
+            <label>Search inventory<input name="search" type="search" placeholder="Make, model, or colour"></label>
+            <label>Year<select name="year"><option value="">All years</option></select></label>
+            <label>Sort<select name="sort">
+                <option value="recent">Newest year</option>
+                <option value="price">Price, low to high</option>
+                <option value="mileage">Mileage, low to high</option>
+            </select></label>
+        </form>
+        <p id="status" role="status">Loading inventory…</p>
+        <div id="inventory" class="inventory"></div>
+    </main>
+
+    <dialog id="vehicle-dialog">
+        <form id="vehicle" class="dialog-body">
+            <h2 id="editor-title">Add vehicle</h2>
+            <div class="details">
+                <label>Make<input name="make" maxlength="60" required></label>
+                <label>Model<input name="model" maxlength="60" required></label>
+                <label>Year<input name="year" type="number" min="1886" max="2100" step="1" required></label>
+                <label>Colour<input name="color" maxlength="60" required></label>
+                <label>Mileage (km)<input name="mileage" type="number" min="0" max="9999999" step="1" required></label>
+                <label>Engine (litres)<input name="litre" type="number" min="0" max="30" step="0.1" required></label>
+                <label>Condition<select name="cond"><option>Excellent</option><option>Good</option><option>Fair</option></select></label>
+                <label>Seller<select name="seller"><option>Dealer</option><option>Private</option></select></label>
+                <label>Price (€)<input name="price" type="number" min="0" max="9999999" step="0.01" required></label>
+            </div>
+            <p id="editor-status" role="status"></p>
+            <div class="actions">
+                <button id="cancel" type="button">Cancel</button>
+                <button class="primary" type="submit">Save vehicle</button>
+            </div>
+        </form>
+    </dialog>
+
+    <template id="vehicle-card">
+        <article class="vehicle">
+            <div>
+                <h2 class="model"></h2>
+                <p class="meta"></p>
+            </div>
+            <strong class="price"></strong>
+            <div class="actions">
+                <button type="button" class="edit">Edit</button>
+                <button type="button" class="remove">Remove</button>
+            </div>
+        </article>
+    </template>
+</body>
+</html>
